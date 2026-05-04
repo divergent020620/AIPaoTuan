@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>aiPaoTuan - AI本地跑团游戏</title>
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+  <nav>
+    <div class="brand" onclick="State.navigate('world-lobby')">🍻 aiPaoTuan</div>
+    <a data-panel="world-lobby" onclick="State.navigate('world-lobby')">🌍 世界</a>
+    <a data-panel="character-lobby" onclick="State.navigate('character-lobby')">👤 角色</a>
+    <a data-panel="game-terminal" onclick="State.navigate('game-terminal')">🎮 游戏</a>
+    <a data-panel="settings" onclick="State.navigate('settings')">⚙️ 设置</a>
+  </nav>
+  <main>
+    <div id="world-lobby" class="panel active"></div>
+    <div id="world-generator" class="panel"></div>
+    <div id="world-editor" class="panel"></div>
+    <div id="character-lobby" class="panel"></div>
+    <div id="character-generator" class="panel"></div>
+    <div id="character-editor" class="panel"></div>
+    <div id="game-terminal" class="panel"></div>
+    <div id="settings" class="panel"></div>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/state.js"></script>
+  <script src="/js/app-world.js"></script>
+  <script src="/js/app-char.js"></script>
+  <script src="/js/app-editors.js"></script>
+  <script src="/js/app-game.js"></script>
+  <script src="/js/app-settings.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

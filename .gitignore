@@ -1,0 +1,34 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime data - contains user content
+data/worlds/
+data/characters/
+data/sessions/
+data/seed_tables/
+
+# Keep config but without secrets
+data/config.json
+
+# Test cache
+.pytest_cache/
